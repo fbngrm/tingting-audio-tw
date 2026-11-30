@@ -7,6 +7,7 @@ hsk2_上来
 hsk2_上网
 hsk2_上面
 hsk2_商场
+hsk2_洗
 hsk2_肉
 hsk2_起来
 hsk2_路
@@ -54,6 +55,7 @@ hsk3_应该
 hsk3_怎样
 hsk3_总是
 hsk3_愿意
+hsk3_搬
 hsk3_数学
 hsk3_新鲜
 hsk3_最后
