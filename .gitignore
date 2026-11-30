@@ -1,3 +1,5 @@
 run.log
 check.jsonl
 *.part.mp3
+flagged.tsv
+check.log
