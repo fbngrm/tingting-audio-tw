@@ -3,7 +3,14 @@ hsk1_下
 hsk1_日
 hsk1_第
 hsk2_上去
+hsk2_上来
+hsk2_上网
+hsk2_上面
+hsk2_商场
+hsk2_肉
+hsk2_起来
 hsk2_路
+hsk2_身体
 hsk2_过_no47
 hsk2_近
 hsk3_一块儿
