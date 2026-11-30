@@ -54913,7 +54913,7 @@
 {"key": "hsk7_坦言", "kind": "word", "text": "坦言", "path": "words/hsk7/坦言.mp3"}
 {"key": "hsk7_坦言_0_normal", "kind": "sentence", "text": "難怪她坦言不會復出。", "path": "sentences/hsk7/坦言_0_normal.mp3"}
 {"key": "hsk7_毯子", "kind": "word", "text": "毯子", "path": "words/hsk7/毯子.mp3"}
-{"key": "hsk7_毯子_0_normal", "kind": "sentence", "text": "能替給我那條毯子嗎？", "path": "sentences/hsk7/毯子_0_normal.mp3"}
+{"key": "hsk7_毯子_0_normal", "kind": "sentence", "text": "能遞給我那條毯子嗎？", "path": "sentences/hsk7/毯子_0_normal.mp3"}
 {"key": "hsk7_炭", "kind": "word", "text": "炭", "path": "words/hsk7/炭.mp3"}
 {"key": "hsk7_炭_0_normal", "kind": "sentence", "text": "冬天我們用炭取暖。", "path": "sentences/hsk7/炭_0_normal.mp3"}
 {"key": "hsk7_探", "kind": "word", "text": "探", "path": "words/hsk7/探.mp3"}
