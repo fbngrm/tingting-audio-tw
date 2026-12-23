@@ -22680,6 +22680,7 @@
 {"key": "hsk5_接收_story_2_normal", "kind": "story", "text": "我打開電腦，接收了一份檔案。", "path": "stories/hsk5/接收_story_2_normal.mp3"}
 {"key": "hsk5_接收_story_3_normal", "kind": "story", "text": "這份檔案是老闆發來的合約。", "path": "stories/hsk5/接收_story_3_normal.mp3"}
 {"key": "hsk5_接收_story_4_normal", "kind": "story", "text": "我仔細閱讀了合約，覺得沒有問題。", "path": "stories/hsk5/接收_story_4_normal.mp3"}
+{"key": "hsk5_结", "kind": "word", "text": "結", "path": "words/hsk5/结.mp3"}
 {"key": "hsk5_结_0_normal", "kind": "sentence", "text": "如果你不會打結，就看我的動作。", "path": "sentences/hsk5/结_0_normal.mp3"}
 {"key": "hsk5_结_1_normal", "kind": "sentence", "text": "請把這兩根繩子結在一起。", "path": "sentences/hsk5/结_1_normal.mp3"}
 {"key": "hsk5_结_2_normal", "kind": "sentence", "text": "他把鞋帶結得很緊，跑步時不會鬆開。", "path": "sentences/hsk5/结_2_normal.mp3"}
@@ -37322,6 +37323,7 @@
 {"key": "hsk6_教训_story_1_normal", "kind": "story", "text": "一次，我偷偷去河邊玩水，結果掉進了河裡。", "path": "stories/hsk6/教训_story_1_normal.mp3"}
 {"key": "hsk6_教训_story_2_normal", "kind": "story", "text": "幸好一個路人救了我，但那次經歷給了我一個深刻的教訓。", "path": "stories/hsk6/教训_story_2_normal.mp3"}
 {"key": "hsk6_教训_story_3_normal", "kind": "story", "text": "從此，我再也不敢違背父母的教訓了。", "path": "stories/hsk6/教训_story_3_normal.mp3"}
+{"key": "hsk6_结", "kind": "word", "text": "結", "path": "words/hsk6/结.mp3"}
 {"key": "hsk6_结_0_normal", "kind": "sentence", "text": "雖然今年天氣不好，但是蘋果樹仍然結了很多果實。", "path": "sentences/hsk6/结_0_normal.mp3"}
 {"key": "hsk6_结_1_normal", "kind": "sentence", "text": "這棵樹今年結了很多桃子。", "path": "sentences/hsk6/结_1_normal.mp3"}
 {"key": "hsk6_结_2_normal", "kind": "sentence", "text": "葡萄在秋天結得又大又甜。", "path": "sentences/hsk6/结_2_normal.mp3"}
