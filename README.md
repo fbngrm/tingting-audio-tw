@@ -20,3 +20,9 @@ narrator and gives quoted speech its speaker's voice. `manifest.jsonl` lists eve
 Words with more than one reading in the data have no clip (the app uses the Mainland one).
 
 `scripts/taiwan/wire-audio.py` writes the list of clips here into the app (`taiwanAudioPaths.ts`).
+
+`short/sentences/hskN/<name>_<i>_normal.mp3` (same app key) are the example sentences the Mainland
+data replaced with shorter ones in HSK 4-7 (December 2026), with their own `manifest.jsonl` and
+`voices.tsv`. The clip at the old path stays the old sentence's, for app versions and caches that
+still have it; app versions with the new sentences play the `short/` clip
+(`generate-audio.py --keys … --out …/short`).
